@@ -1,0 +1,73 @@
+{
+    "frames": [
+        {
+            "filename": "player-character_idle",
+            "frame": {
+                "w": 16,
+                "h": 16,
+                "x": 1,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "player-character_walk",
+            "frame": {
+                "w": 16,
+                "h": 16,
+                "x": 18,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "player-character_up_left_foot",
+            "frame": {
+                "w": 16,
+                "h": 16,
+                "x": 1,
+                "y": 18
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "player-character_walk1",
+            "frame": {
+                "w": 16,
+                "h": 16,
+                "x": 18,
+                "y": 18
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "player-character_up_right_foot",
+            "frame": {
+                "w": 16,
+                "h": 16,
+                "x": 35,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    ],
+    "meta": {
+        "description": "Atlas generado con Atlas Packer Gamma V2",
+        "web": "https://gammafp.github.io/atlas-packer-phaser/"
+    }
+}

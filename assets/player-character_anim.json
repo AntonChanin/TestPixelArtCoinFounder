@@ -1,0 +1,40 @@
+{
+    "anims": [
+        {
+            "key": "player-character_walk",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "player-character",
+                    "frame": "player-character_walk"
+                },
+                {
+                    "key": "player-character",
+                    "frame": "player-character_up_left_foot"
+                },
+                {
+                    "key": "player-character",
+                    "frame": "player-character_walk1"
+                },
+                {
+                    "key": "player-character",
+                    "frame": "player-character_up_right_foot"
+                }
+            ]
+        },
+        {
+            "key": "player-character_idle",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "player-character",
+                    "frame": "player-character_idle"
+                }
+            ]
+        }
+    ]
+}
